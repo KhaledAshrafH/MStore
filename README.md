@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/cover.png" alt="MStore cover" width="100%" />
+<img src="assets/MStore-cover-rounded.png" alt="MStore cover" width="100%" />
 
 # MStore
 
